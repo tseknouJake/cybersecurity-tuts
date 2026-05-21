@@ -22,7 +22,14 @@ public final class CryptographyI {
         // 2. Convert the encrypted string to UTF-8 bytes.
         // 3. Pack the bytes into 64-bit long blocks.
         // 4. Return the block array.
-        throw new UnsupportedOperationException("TODO: implement Lab 1.1 encryption");
+
+        String actualKey;
+
+        for (int i = 0; i < message.length(); i++) {
+            actualKey = message.charAt(i);
+
+        }
+
     }
 
     /**

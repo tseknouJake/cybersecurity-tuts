@@ -6,7 +6,7 @@ public class Main {
 
         // Uncomment these lines after you implement the methods in CryptographyI.
         //
-        // long[] blockCipherText = CryptographyI.encrypt(message, key);
+        long[] blockCipherText = CryptographyI.encrypt(message, key);
         // String blockPlainText = CryptographyI.decrypt(blockCipherText, key);
         //
         // long[] ctrCipherText = CryptographyI.encryptCounterMode(message, key, nonce);
